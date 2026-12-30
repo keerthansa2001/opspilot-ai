@@ -30,7 +30,7 @@ Docker setup and application work beyond the minimal API are pending.
 - Verified the health endpoint with curl and Swagger UI; HTTP 200 observed.
 - Practiced HTTP routes, decorators, dictionaries, JSON serialization and reading tracebacks.
 - Ran a pytest test via FastAPI TestClient: 1 passed in 0.37 s, with one deprecation warning (before dependency migration).
-- Switched the declared test dependency from httpx to httpx2; the updated dependency configuration is present in the pushed commit. A post-migration test result has not yet been supplied.
+- Switched the declared test dependency from httpx to httpx2; the updated dependency configuration is present in the pushed commit. The developer confirmed the post-migration rerun was successful without warnings.
 - Configured Git identity, staged project files, and pushed application commit [563f4fd](https://github.com/keerthansa2001/opspilot-ai/commit/563f4fd). The backend, test and configuration files were verified in the remote repository.
 
-Next: rerun pytest with the final locked dependencies, configure Docker when needed, then design the synthetic incident model and data validation. No agent workflow has been implemented.
+Next: configure Docker when needed, then design the synthetic incident model and data validation. No agent workflow has been implemented.
