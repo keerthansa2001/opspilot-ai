@@ -2,7 +2,7 @@
 
 Production-oriented agentic AI platform for evidence-based infrastructure incident investigation and human-approved remediation.
 
-**Status:** Early development — requirements, architecture and local development setup documented. Application implementation is pending.
+**Status:** Early development — local FastAPI backend and health endpoint implemented; initial automated test passed. Incident investigation and agent orchestration are planned.
 
 ## Overview
 OpsPilot AI will help an operations engineer investigate a simulated infrastructure incident by correlating logs, metrics, deployment history and runbooks. It will produce a cited diagnosis, recommend a scoped response, require explicit approval for remediation, verify the outcome, and maintain an audit trail.
@@ -26,9 +26,11 @@ Clone the repository into your development environment:
 ```bash
 git clone https://github.com/keerthansa2001/opspilot-ai.git
 cd opspilot-ai
+uv sync
+uv run uvicorn backend.main:app --reload
 ```
 
-See the [development environment guide](docs/setup-guide.md) for verified tooling and installation steps. Application startup instructions will be added after the first runnable implementation.
+See the [development environment guide](docs/setup-guide.md) for verified tooling and installation steps. The local API exposes `GET /`, `GET /health`, and interactive documentation at `http://127.0.0.1:8000/docs`. Run `uv run python -m pytest -v` from the repository root. See [testing](docs/testing.md) for verified results and limitations.
 
 ## Documentation
 | Document | Purpose |
@@ -40,6 +42,8 @@ See the [development environment guide](docs/setup-guide.md) for verified toolin
 | [Troubleshooting](docs/troubleshooting.md) | Observed issues and resolutions |
 | [Architecture decision record](docs/decisions/0001-development-environment.md) | Linux-first and Python tooling rationale |
 | [Roadmap](docs/roadmap.md) | Implementation milestones |
+| [API reference](docs/api-reference.md) | Implemented endpoints |
+| [Testing](docs/testing.md) | Test commands and observed results |
 | [Changelog](CHANGELOG.md) | Repository changes |
 
 ## Development approach
