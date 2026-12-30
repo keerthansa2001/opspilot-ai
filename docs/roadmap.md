@@ -19,7 +19,9 @@ Testing and security begin with the first implementation, not only phase 7. Use 
 - [x] WSL2, Ubuntu, Linux Git, uv and Python 3.12 installed and verified.
 - [x] VS Code connected to WSL and integrated terminal verified.
 - [x] GitHub repository created.
-- [ ] Repository cloned locally.
-- [ ] Python project metadata and dependency lock initialized.
-- [ ] Minimal FastAPI endpoint implemented and tested.
+- [x] Repository cloned locally.
+- [x] Python project metadata and dependency lock initialized.
+- [x] Minimal FastAPI endpoint implemented and initial test passed.
+- [x] Application code pushed to GitHub.
+- [ ] Confirm test rerun after migrating the dev HTTP client to httpx2.
 - [ ] Docker development environment configured when needed.
