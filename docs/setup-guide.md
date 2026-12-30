@@ -45,10 +45,21 @@ uv --version
 python3.12 --version
 ```
 
-The developer verified the Linux directory and all three executable versions in the integrated terminal. Keep the system Python untouched; select Python 3.12 explicitly for the project. Project dependencies, virtual environment and Docker are pending.
+The developer verified the Linux directory and all three executable versions in the integrated terminal. Keep the system Python untouched; select Python 3.12 explicitly for the project. Project dependencies and virtual environment are initialized; Docker remains pending.
 
-## Next steps
-Clone the repository, initialize the project package, pin Python, and verify with a minimal backend.
+## Run the current backend
+
+```bash
+cd ~/projects/opspilot-ai
+uv sync
+uv run uvicorn backend.main:app --reload
+```
+
+In a second terminal, run `curl http://127.0.0.1:8000/health`. The interactive documentation is at `http://127.0.0.1:8000/docs`. Use Ctrl+C in the server terminal to stop it.
+
+Run automated tests from the repository root with `uv run python -m pytest -v`.
+
+The initial project was created using `uv init --bare --python 3.12`, `uv python pin 3.12`, and `uv sync`. New contributors should use the committed project files rather than re-initializing the project.
 
 ## Official references
 - [WSL installation](https://learn.microsoft.com/windows/wsl/install)
