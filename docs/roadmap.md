@@ -23,5 +23,5 @@ Testing and security begin with the first implementation, not only phase 7. Use 
 - [x] Python project metadata and dependency lock initialized.
 - [x] Minimal FastAPI endpoint implemented and initial test passed.
 - [x] Application code pushed to GitHub.
-- [ ] Confirm test rerun after migrating the dev HTTP client to httpx2.
+- [x] Developer confirmed warning-free test rerun after migrating to httpx2.
 - [ ] Docker development environment configured when needed.
